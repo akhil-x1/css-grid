@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Grid tracks</title>
+        <style>
+            .container{
+                display:grid;
+                grid-template-columns:auto auto auto;
+                gap:5px;
+                background-color:dodgerblue;
+                padding:10px;
+            }
+            .template-column-mixed-width{
+                grid-template-columns:80px 200px auto;
+            }
+            .template-column-with-fr-unit{
+                grid-template-columns:1fr 2fr 1fr;
+            }
+            .template-column-width-with-repeat-function{
+                grid-template-columns:repeat(3,1fr);
+            }
+            .template-columns-width-with-minmax-function{
+                grid-template-columns:minmax(300px,1fr) 2fr 2fr;
+            }
+
+            .grid-template-row{
+                grid-template-rows:80px 200px
+            }
+            .item{
+                font-size:30px;
+                text-align:center;
+                padding:10px;
+                background-color:#f1f1f1
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <h2>Grid template columns: auto</h2>
+            <div class="container">
+                <div class="item">1</div>
+                <div  class="item">2</div>
+                <div  class="item">3</div>
+                <div class="item">4</div>
+                <div class="item">5</div>
+            </div>
+        </div>
+        <div>
+            <h2>Grid columns with mixed width</h2>
+            <div class="container template-column-mixed-width">
+                <div class="item">1</div>
+                <div  class="item">2</div>
+                <div  class="item">3</div>
+                <div class="item">4</div>
+                <div class="item">5</div>
+            </div>
+        </div>
+        <div>
+            <h2>Grid columns with fr units</h2>
+            <div class="container template-column-with-fr-unit">
+                <div class="item">1</div>
+                <div  class="item">2</div>
+                <div  class="item">3</div>
+                <div class="item">4</div>
+                <div class="item">5</div>
+            </div>
+        </div>
+        <div>
+            <h2>Grid columns with repeat function</h2>
+            <div class="container template-column-width-with-repeat-function">
+                <div class="item">1</div>
+                <div  class="item">2</div>
+                <div  class="item">3</div>
+                <div class="item">4</div>
+                <div class="item">5</div>
+            </div>
+        </div>
+        <div>
+            <h2>Grid columns with minmax function</h2>
+            <div class="container template-columns-width-with-minmax-function">
+                <div class="item">1</div>
+                <div  class="item">2</div>
+                <div  class="item">3</div>
+                <div class="item">4</div>
+                <div class="item">5</div>
+            </div>
+        </div>
+        <div>
+            <h2>Grid template row property</h2>
+            <div class="container grid-template-row">
+                <div class="item">1</div>
+                <div  class="item">2</div>
+                <div  class="item">3</div>
+                <div class="item">4</div>
+                <div class="item">5</div>
+                <div class="item">6</div>
+                <div class="item">7</div>
+                <div class="item">8</div>
+                <div class="item">9</div>
+            </div>
+        </div>
+    </body>
+</html>
