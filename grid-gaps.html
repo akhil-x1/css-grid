@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Grid gaps</title>
+        <style>
+            .container{
+                display:grid;
+                grid-template-columns:auto auto auto;
+                background-color:dodgerblue;
+                padding:10px;
+                column-gap:50px;
+            }
+            .container-row{
+                display:grid;
+                grid-template-columns:auto auto auto;
+                row-gap:50px;
+                background-color:dodgerblue;
+                padding:10px;
+
+            }
+            .container-gap{
+                display:grid;
+                grid-template-columns:auto auto auto;
+                gap:50px;
+                background-color:dodgerblue;
+                padding:10px;
+            }
+            .container-row-column{
+                display:grid;
+                grid-template-columns:auto auto auto;
+                gap:20px 100px;
+                background-color:dodgerblue;
+                padding:10px;
+            }
+            .item{
+                text-align:center;
+                font-size:30px;
+                padding:10px;
+                background-color:#f1f1f1;
+                border: 1px solid black;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+        <h2>Column Gaps</h2>
+        <div class="container">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+        </div>
+        </div>
+        <h2>Row Gaps</h2>
+        <div class="container-row">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+        </div>
+        <h2>Gaps</h2>
+        <div class="container-gap">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+        </div>
+        <h2>Gaps (row & column)</h2>
+        <div class="container-row-column">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+        </div>
+    </body>
+</html>
